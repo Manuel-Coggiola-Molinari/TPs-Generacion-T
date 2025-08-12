@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora de Jubilación</title>
+</head>
+<body>
+  <h1>Calculadora de Jubilación</h1>
+
+  <label for="edad">Edad:</label>
+  <input type="number" id="edad" min="0" max="120" /><br><br>
+
+  <label for="genero">Género:</label>
+  <select id="genero">
+    <option value="">Seleccionar</option>
+    <option value="mujer">Mujer</option>
+    <option value="hombre">Hombre</option>
+  </select><br><br>
+
+  <button id="btnVerificar">Verificar Jubilación</button>
+
+  <p id="resultado" style="margin-top:20px; font-weight:bold;"></p>
+
+  <script src="verificacion.js"></script>
+</body>
+</html>

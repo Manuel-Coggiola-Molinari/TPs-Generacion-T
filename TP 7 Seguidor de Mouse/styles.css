@@ -1,0 +1,12 @@
+body{
+    height: 100vh;
+    background-image: url('./imagenes/la\ cocina\ de\ la\ rata.jpeg');
+    margin : 0;
+}
+
+.img {
+  position: fixed;
+  transform: translate(-77%, -48%);
+  pointer-events: none;
+}
+
